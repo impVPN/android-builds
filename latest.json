@@ -1,29 +1,29 @@
 {
-  "latest_version": "1.5.19",
-  "build_number": 5019,
-  "tag": "v1.5.19-b5019",
-  "download_url": "https://github.com/impVPN/android-builds/releases/download/v1.5.19-b5019/impvpn-android-arm64-v8a.apk",
+  "latest_version": "1.5.20",
+  "build_number": 5020,
+  "tag": "v1.5.20-b5020",
+  "download_url": "https://github.com/impVPN/android-builds/releases/download/v1.5.20-b5020/impvpn-android-arm64-v8a.apk",
   "download_urls": {
-    "arm64-v8a": "https://github.com/impVPN/android-builds/releases/download/v1.5.19-b5019/impvpn-android-arm64-v8a.apk",
-    "armeabi-v7a": "https://github.com/impVPN/android-builds/releases/download/v1.5.19-b5019/impvpn-android-armeabi-v7a.apk",
-    "x86_64": "https://github.com/impVPN/android-builds/releases/download/v1.5.19-b5019/impvpn-android-x86_64.apk"
+    "arm64-v8a": "https://github.com/impVPN/android-builds/releases/download/v1.5.20-b5020/impvpn-android-arm64-v8a.apk",
+    "armeabi-v7a": "https://github.com/impVPN/android-builds/releases/download/v1.5.20-b5020/impvpn-android-armeabi-v7a.apk",
+    "x86_64": "https://github.com/impVPN/android-builds/releases/download/v1.5.20-b5020/impvpn-android-x86_64.apk"
   },
   "is_critical": false,
-  "published_at": "2026-11-30T16:17:53.880070+00:00",
+  "published_at": "2026-11-30T19:33:56.678064+00:00",
   "sha256": {
-    "impvpn-android-arm64-v8a.apk": "93d7c3e3bbd3ae494ac32477b2590232c78591f6b57f1497b517ba6ce0e2a451",
-    "impvpn-android-armeabi-v7a.apk": "9e826f32c1de38bd37a61545bb94425d9eb196fab3f294ddee77a15bf99b2c02",
-    "impvpn-android-x86_64.apk": "c0f5deabe9a2db7699cd257cd5a6e53d518ed22b2a94cf07e39c1198acd8f0e3"
+    "impvpn-android-arm64-v8a.apk": "d3711b03b9cf29cd62336cdc74f06c2fc7a34775b48d23141731b54f1bb92953",
+    "impvpn-android-armeabi-v7a.apk": "146e94ae5d1069fc565db55c33d117cc8778d1ec2699931f82aa9930404cf1d0",
+    "impvpn-android-x86_64.apk": "d37a5b779e341a97551524f13278e2ed999455c84dcbd142cea3f19b61bb4a3a"
   },
   "sha256s": {
-    "arm64-v8a": "93d7c3e3bbd3ae494ac32477b2590232c78591f6b57f1497b517ba6ce0e2a451",
-    "armeabi-v7a": "9e826f32c1de38bd37a61545bb94425d9eb196fab3f294ddee77a15bf99b2c02",
-    "x86_64": "c0f5deabe9a2db7699cd257cd5a6e53d518ed22b2a94cf07e39c1198acd8f0e3"
+    "arm64-v8a": "d3711b03b9cf29cd62336cdc74f06c2fc7a34775b48d23141731b54f1bb92953",
+    "armeabi-v7a": "146e94ae5d1069fc565db55c33d117cc8778d1ec2699931f82aa9930404cf1d0",
+    "x86_64": "d37a5b779e341a97551524f13278e2ed999455c84dcbd142cea3f19b61bb4a3a"
   },
   "file_sizes": {
     "arm64-v8a": 98925953,
     "armeabi-v7a": 92196235,
     "x86_64": 104988018
   },
-  "release_notes": "Если наш сайт недоступен, приложение получит обновления и новые адреса через запасной канал.\nОкно обновления теперь появляется и без входа в аккаунт."
+  "release_notes": "Если наш сайт недоступен, приложение скачает правила маршрутизации через запасной канал."
 }
