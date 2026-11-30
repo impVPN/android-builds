@@ -1,29 +1,29 @@
 {
-  "latest_version": "1.5.18",
-  "build_number": 5018,
-  "tag": "v1.5.18-b5018",
-  "download_url": "https://github.com/impVPN/android-builds/releases/download/v1.5.18-b5018/impvpn-android-arm64-v8a.apk",
+  "latest_version": "1.5.19",
+  "build_number": 5019,
+  "tag": "v1.5.19-b5019",
+  "download_url": "https://github.com/impVPN/android-builds/releases/download/v1.5.19-b5019/impvpn-android-arm64-v8a.apk",
   "download_urls": {
-    "arm64-v8a": "https://github.com/impVPN/android-builds/releases/download/v1.5.18-b5018/impvpn-android-arm64-v8a.apk",
-    "armeabi-v7a": "https://github.com/impVPN/android-builds/releases/download/v1.5.18-b5018/impvpn-android-armeabi-v7a.apk",
-    "x86_64": "https://github.com/impVPN/android-builds/releases/download/v1.5.18-b5018/impvpn-android-x86_64.apk"
+    "arm64-v8a": "https://github.com/impVPN/android-builds/releases/download/v1.5.19-b5019/impvpn-android-arm64-v8a.apk",
+    "armeabi-v7a": "https://github.com/impVPN/android-builds/releases/download/v1.5.19-b5019/impvpn-android-armeabi-v7a.apk",
+    "x86_64": "https://github.com/impVPN/android-builds/releases/download/v1.5.19-b5019/impvpn-android-x86_64.apk"
   },
   "is_critical": false,
-  "published_at": "2026-11-27T14:49:39.039421+00:00",
+  "published_at": "2026-11-30T16:17:53.880070+00:00",
   "sha256": {
-    "impvpn-android-arm64-v8a.apk": "257423d6a9c435d2805cdbe3128beac33a92b2c3c8c7e75664ac3cddedb9e92f",
-    "impvpn-android-armeabi-v7a.apk": "edad98432c827bd2ba4f38f446cd53e47be858bb9bda59ff7da3d66a68145f4b",
-    "impvpn-android-x86_64.apk": "e1faf27623a7a9cb34175df7d6313e458d40b9bad4f7deaafbb88a8f427d31b0"
+    "impvpn-android-arm64-v8a.apk": "93d7c3e3bbd3ae494ac32477b2590232c78591f6b57f1497b517ba6ce0e2a451",
+    "impvpn-android-armeabi-v7a.apk": "9e826f32c1de38bd37a61545bb94425d9eb196fab3f294ddee77a15bf99b2c02",
+    "impvpn-android-x86_64.apk": "c0f5deabe9a2db7699cd257cd5a6e53d518ed22b2a94cf07e39c1198acd8f0e3"
   },
   "sha256s": {
-    "arm64-v8a": "257423d6a9c435d2805cdbe3128beac33a92b2c3c8c7e75664ac3cddedb9e92f",
-    "armeabi-v7a": "edad98432c827bd2ba4f38f446cd53e47be858bb9bda59ff7da3d66a68145f4b",
-    "x86_64": "e1faf27623a7a9cb34175df7d6313e458d40b9bad4f7deaafbb88a8f427d31b0"
+    "arm64-v8a": "93d7c3e3bbd3ae494ac32477b2590232c78591f6b57f1497b517ba6ce0e2a451",
+    "armeabi-v7a": "9e826f32c1de38bd37a61545bb94425d9eb196fab3f294ddee77a15bf99b2c02",
+    "x86_64": "c0f5deabe9a2db7699cd257cd5a6e53d518ed22b2a94cf07e39c1198acd8f0e3"
   },
   "file_sizes": {
     "arm64-v8a": 98925953,
-    "armeabi-v7a": 92163467,
-    "x86_64": 104922482
+    "armeabi-v7a": 92196235,
+    "x86_64": 104988018
   },
-  "release_notes": "Приложение переехало на новые адреса сайта и кабинета. Подписка обновится сама.\nОтвязывать устройства теперь можно без ожидания."
+  "release_notes": "Если наш сайт недоступен, приложение получит обновления и новые адреса через запасной канал.\nОкно обновления теперь появляется и без входа в аккаунт."
 }
