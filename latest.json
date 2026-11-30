@@ -1,0 +1,29 @@
+{
+  "latest_version": "1.5.18",
+  "build_number": 5018,
+  "tag": "v1.5.18-b5018",
+  "download_url": "https://github.com/impVPN/android-builds/releases/download/v1.5.18-b5018/impvpn-android-arm64-v8a.apk",
+  "download_urls": {
+    "arm64-v8a": "https://github.com/impVPN/android-builds/releases/download/v1.5.18-b5018/impvpn-android-arm64-v8a.apk",
+    "armeabi-v7a": "https://github.com/impVPN/android-builds/releases/download/v1.5.18-b5018/impvpn-android-armeabi-v7a.apk",
+    "x86_64": "https://github.com/impVPN/android-builds/releases/download/v1.5.18-b5018/impvpn-android-x86_64.apk"
+  },
+  "is_critical": false,
+  "published_at": "2026-11-27T14:49:39.039421+00:00",
+  "sha256": {
+    "impvpn-android-arm64-v8a.apk": "257423d6a9c435d2805cdbe3128beac33a92b2c3c8c7e75664ac3cddedb9e92f",
+    "impvpn-android-armeabi-v7a.apk": "edad98432c827bd2ba4f38f446cd53e47be858bb9bda59ff7da3d66a68145f4b",
+    "impvpn-android-x86_64.apk": "e1faf27623a7a9cb34175df7d6313e458d40b9bad4f7deaafbb88a8f427d31b0"
+  },
+  "sha256s": {
+    "arm64-v8a": "257423d6a9c435d2805cdbe3128beac33a92b2c3c8c7e75664ac3cddedb9e92f",
+    "armeabi-v7a": "edad98432c827bd2ba4f38f446cd53e47be858bb9bda59ff7da3d66a68145f4b",
+    "x86_64": "e1faf27623a7a9cb34175df7d6313e458d40b9bad4f7deaafbb88a8f427d31b0"
+  },
+  "file_sizes": {
+    "arm64-v8a": 98925953,
+    "armeabi-v7a": 92163467,
+    "x86_64": 104922482
+  },
+  "release_notes": "Приложение переехало на новые адреса сайта и кабинета. Подписка обновится сама.\nОтвязывать устройства теперь можно без ожидания."
+}
