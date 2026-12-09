@@ -1,29 +1,29 @@
 {
-  "latest_version": "1.5.20",
-  "build_number": 5020,
-  "tag": "v1.5.20-b5020",
-  "download_url": "https://github.com/impVPN/android-builds/releases/download/v1.5.20-b5020/impvpn-android-arm64-v8a.apk",
+  "latest_version": "1.5.21",
+  "build_number": 5021,
+  "tag": "v1.5.21-b5021",
+  "download_url": "https://github.com/impVPN/android-builds/releases/download/v1.5.21-b5021/impvpn-android-arm64-v8a.apk",
   "download_urls": {
-    "arm64-v8a": "https://github.com/impVPN/android-builds/releases/download/v1.5.20-b5020/impvpn-android-arm64-v8a.apk",
-    "armeabi-v7a": "https://github.com/impVPN/android-builds/releases/download/v1.5.20-b5020/impvpn-android-armeabi-v7a.apk",
-    "x86_64": "https://github.com/impVPN/android-builds/releases/download/v1.5.20-b5020/impvpn-android-x86_64.apk"
+    "arm64-v8a": "https://github.com/impVPN/android-builds/releases/download/v1.5.21-b5021/impvpn-android-arm64-v8a.apk",
+    "armeabi-v7a": "https://github.com/impVPN/android-builds/releases/download/v1.5.21-b5021/impvpn-android-armeabi-v7a.apk",
+    "x86_64": "https://github.com/impVPN/android-builds/releases/download/v1.5.21-b5021/impvpn-android-x86_64.apk"
   },
   "is_critical": false,
-  "published_at": "2026-11-30T19:33:56.678064+00:00",
+  "published_at": "2026-12-09T17:43:09.750088+00:00",
   "sha256": {
-    "impvpn-android-arm64-v8a.apk": "d3711b03b9cf29cd62336cdc74f06c2fc7a34775b48d23141731b54f1bb92953",
-    "impvpn-android-armeabi-v7a.apk": "146e94ae5d1069fc565db55c33d117cc8778d1ec2699931f82aa9930404cf1d0",
-    "impvpn-android-x86_64.apk": "d37a5b779e341a97551524f13278e2ed999455c84dcbd142cea3f19b61bb4a3a"
+    "impvpn-android-arm64-v8a.apk": "cbc2eeef9bab3b9d805912293d52e453f0b8b94238948b0a3968b1ccbc17c36e",
+    "impvpn-android-armeabi-v7a.apk": "15ce18a52f554f767d6493e8d51b51974aba854e03d895ba0ce2df703df5551a",
+    "impvpn-android-x86_64.apk": "cfaa00c75bcb75ae8b1abdddfc2438bec2f6ae18ab470f5d5515648abbbcb970"
   },
   "sha256s": {
-    "arm64-v8a": "d3711b03b9cf29cd62336cdc74f06c2fc7a34775b48d23141731b54f1bb92953",
-    "armeabi-v7a": "146e94ae5d1069fc565db55c33d117cc8778d1ec2699931f82aa9930404cf1d0",
-    "x86_64": "d37a5b779e341a97551524f13278e2ed999455c84dcbd142cea3f19b61bb4a3a"
+    "arm64-v8a": "cbc2eeef9bab3b9d805912293d52e453f0b8b94238948b0a3968b1ccbc17c36e",
+    "armeabi-v7a": "15ce18a52f554f767d6493e8d51b51974aba854e03d895ba0ce2df703df5551a",
+    "x86_64": "cfaa00c75bcb75ae8b1abdddfc2438bec2f6ae18ab470f5d5515648abbbcb970"
   },
   "file_sizes": {
     "arm64-v8a": 98925953,
     "armeabi-v7a": 92196235,
     "x86_64": 104988018
   },
-  "release_notes": "Если наш сайт недоступен, приложение скачает правила маршрутизации через запасной канал."
+  "release_notes": "На телефонах Xiaomi, Redmi и POCO приложение подсказывает, где разрешить работу в фоне, чтобы VPN не выключался."
 }
