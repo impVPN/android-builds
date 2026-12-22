@@ -1,29 +1,29 @@
 {
-  "latest_version": "1.5.21",
-  "build_number": 5021,
-  "tag": "v1.5.21-b5021",
-  "download_url": "https://github.com/impVPN/android-builds/releases/download/v1.5.21-b5021/impvpn-android-arm64-v8a.apk",
+  "latest_version": "1.5.22",
+  "build_number": 5022,
+  "tag": "v1.5.22-b5022",
+  "download_url": "https://github.com/impVPN/android-builds/releases/download/v1.5.22-b5022/impvpn-android-arm64-v8a.apk",
   "download_urls": {
-    "arm64-v8a": "https://github.com/impVPN/android-builds/releases/download/v1.5.21-b5021/impvpn-android-arm64-v8a.apk",
-    "armeabi-v7a": "https://github.com/impVPN/android-builds/releases/download/v1.5.21-b5021/impvpn-android-armeabi-v7a.apk",
-    "x86_64": "https://github.com/impVPN/android-builds/releases/download/v1.5.21-b5021/impvpn-android-x86_64.apk"
+    "arm64-v8a": "https://github.com/impVPN/android-builds/releases/download/v1.5.22-b5022/impvpn-android-arm64-v8a.apk",
+    "armeabi-v7a": "https://github.com/impVPN/android-builds/releases/download/v1.5.22-b5022/impvpn-android-armeabi-v7a.apk",
+    "x86_64": "https://github.com/impVPN/android-builds/releases/download/v1.5.22-b5022/impvpn-android-x86_64.apk"
   },
   "is_critical": false,
-  "published_at": "2026-12-09T17:43:09.750088+00:00",
+  "published_at": "2026-12-22T08:26:46.188585+00:00",
   "sha256": {
-    "impvpn-android-arm64-v8a.apk": "cbc2eeef9bab3b9d805912293d52e453f0b8b94238948b0a3968b1ccbc17c36e",
-    "impvpn-android-armeabi-v7a.apk": "15ce18a52f554f767d6493e8d51b51974aba854e03d895ba0ce2df703df5551a",
-    "impvpn-android-x86_64.apk": "cfaa00c75bcb75ae8b1abdddfc2438bec2f6ae18ab470f5d5515648abbbcb970"
+    "impvpn-android-arm64-v8a.apk": "a33f1abdbdcbfb4593bc2bdfcb4b06e20e27f210d21b5f07197e98e9f7872593",
+    "impvpn-android-armeabi-v7a.apk": "6b85a64078b02ef07f8a3b435375e1d3eac9d6a598a65b2ab35ac0d3a3cc9d09",
+    "impvpn-android-x86_64.apk": "ebccb10b18120118b7573324ce30803e9c51c38b6ba092407ef8e4b12c530c86"
   },
   "sha256s": {
-    "arm64-v8a": "cbc2eeef9bab3b9d805912293d52e453f0b8b94238948b0a3968b1ccbc17c36e",
-    "armeabi-v7a": "15ce18a52f554f767d6493e8d51b51974aba854e03d895ba0ce2df703df5551a",
-    "x86_64": "cfaa00c75bcb75ae8b1abdddfc2438bec2f6ae18ab470f5d5515648abbbcb970"
+    "arm64-v8a": "a33f1abdbdcbfb4593bc2bdfcb4b06e20e27f210d21b5f07197e98e9f7872593",
+    "armeabi-v7a": "6b85a64078b02ef07f8a3b435375e1d3eac9d6a598a65b2ab35ac0d3a3cc9d09",
+    "x86_64": "ebccb10b18120118b7573324ce30803e9c51c38b6ba092407ef8e4b12c530c86"
   },
   "file_sizes": {
     "arm64-v8a": 98925953,
     "armeabi-v7a": 92196235,
     "x86_64": 104988018
   },
-  "release_notes": "На телефонах Xiaomi, Redmi и POCO приложение подсказывает, где разрешить работу в фоне, чтобы VPN не выключался."
+  "release_notes": "Исправили зависание Telegram на «Соединение…» после перезапуска VPN. Приложение меньше расходует заряд в фоне. При пополнении видно, если не указан email."
 }
