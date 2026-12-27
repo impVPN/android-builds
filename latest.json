@@ -1,29 +1,29 @@
 {
-  "latest_version": "1.5.22",
-  "build_number": 5022,
-  "tag": "v1.5.22-b5022",
-  "download_url": "https://github.com/impVPN/android-builds/releases/download/v1.5.22-b5022/impvpn-android-arm64-v8a.apk",
+  "latest_version": "1.5.23",
+  "build_number": 5023,
+  "tag": "v1.5.23-b5023",
+  "download_url": "https://github.com/impVPN/android-builds/releases/download/v1.5.23-b5023/impvpn-android-arm64-v8a.apk",
   "download_urls": {
-    "arm64-v8a": "https://github.com/impVPN/android-builds/releases/download/v1.5.22-b5022/impvpn-android-arm64-v8a.apk",
-    "armeabi-v7a": "https://github.com/impVPN/android-builds/releases/download/v1.5.22-b5022/impvpn-android-armeabi-v7a.apk",
-    "x86_64": "https://github.com/impVPN/android-builds/releases/download/v1.5.22-b5022/impvpn-android-x86_64.apk"
+    "arm64-v8a": "https://github.com/impVPN/android-builds/releases/download/v1.5.23-b5023/impvpn-android-arm64-v8a.apk",
+    "armeabi-v7a": "https://github.com/impVPN/android-builds/releases/download/v1.5.23-b5023/impvpn-android-armeabi-v7a.apk",
+    "x86_64": "https://github.com/impVPN/android-builds/releases/download/v1.5.23-b5023/impvpn-android-x86_64.apk"
   },
   "is_critical": false,
-  "published_at": "2026-12-22T08:26:46.188585+00:00",
+  "published_at": "2026-12-27T10:50:05.708549+00:00",
   "sha256": {
-    "impvpn-android-arm64-v8a.apk": "a33f1abdbdcbfb4593bc2bdfcb4b06e20e27f210d21b5f07197e98e9f7872593",
-    "impvpn-android-armeabi-v7a.apk": "6b85a64078b02ef07f8a3b435375e1d3eac9d6a598a65b2ab35ac0d3a3cc9d09",
-    "impvpn-android-x86_64.apk": "ebccb10b18120118b7573324ce30803e9c51c38b6ba092407ef8e4b12c530c86"
+    "impvpn-android-arm64-v8a.apk": "0d0a23fd2c1ed8593e3a6fa818a5708131bbd7c92186db65ac1cd68494021ce1",
+    "impvpn-android-armeabi-v7a.apk": "3d21a85fd024b97b269b159d4d395e1e8c278702092591fd0e2f685ceda3725f",
+    "impvpn-android-x86_64.apk": "86ba7d9e74834d8dafa9f1648b10bc520fb4ae0749da5d96f2116a6cf8cd02d8"
   },
   "sha256s": {
-    "arm64-v8a": "a33f1abdbdcbfb4593bc2bdfcb4b06e20e27f210d21b5f07197e98e9f7872593",
-    "armeabi-v7a": "6b85a64078b02ef07f8a3b435375e1d3eac9d6a598a65b2ab35ac0d3a3cc9d09",
-    "x86_64": "ebccb10b18120118b7573324ce30803e9c51c38b6ba092407ef8e4b12c530c86"
+    "arm64-v8a": "0d0a23fd2c1ed8593e3a6fa818a5708131bbd7c92186db65ac1cd68494021ce1",
+    "armeabi-v7a": "3d21a85fd024b97b269b159d4d395e1e8c278702092591fd0e2f685ceda3725f",
+    "x86_64": "86ba7d9e74834d8dafa9f1648b10bc520fb4ae0749da5d96f2116a6cf8cd02d8"
   },
   "file_sizes": {
     "arm64-v8a": 98925953,
     "armeabi-v7a": 92196235,
     "x86_64": 104988018
   },
-  "release_notes": "Исправили зависание Telegram на «Соединение…» после перезапуска VPN. Приложение меньше расходует заряд в фоне. При пополнении видно, если не указан email."
+  "release_notes": "Если телефон не разрешает приложению обновить само себя, обновление теперь можно скачать через браузер."
 }
