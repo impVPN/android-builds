@@ -1,29 +1,29 @@
 {
-  "latest_version": "1.5.24",
-  "build_number": 5024,
-  "tag": "v1.5.24-b5024",
-  "download_url": "https://github.com/impVPN/android-builds/releases/download/v1.5.24-b5024/impvpn-android-arm64-v8a.apk",
+  "latest_version": "1.5.25",
+  "build_number": 5025,
+  "tag": "v1.5.25-b5025",
+  "download_url": "https://github.com/impVPN/android-builds/releases/download/v1.5.25-b5025/impvpn-android-arm64-v8a.apk",
   "download_urls": {
-    "arm64-v8a": "https://github.com/impVPN/android-builds/releases/download/v1.5.24-b5024/impvpn-android-arm64-v8a.apk",
-    "armeabi-v7a": "https://github.com/impVPN/android-builds/releases/download/v1.5.24-b5024/impvpn-android-armeabi-v7a.apk",
-    "x86_64": "https://github.com/impVPN/android-builds/releases/download/v1.5.24-b5024/impvpn-android-x86_64.apk"
+    "arm64-v8a": "https://github.com/impVPN/android-builds/releases/download/v1.5.25-b5025/impvpn-android-arm64-v8a.apk",
+    "armeabi-v7a": "https://github.com/impVPN/android-builds/releases/download/v1.5.25-b5025/impvpn-android-armeabi-v7a.apk",
+    "x86_64": "https://github.com/impVPN/android-builds/releases/download/v1.5.25-b5025/impvpn-android-x86_64.apk"
   },
   "is_critical": false,
-  "published_at": "2026-12-28T20:23:56.426832+00:00",
+  "published_at": "2026-12-28T23:19:02.829483+00:00",
   "sha256": {
-    "impvpn-android-arm64-v8a.apk": "5e17245e5cb4a34289f9543a0154172dd5a1c4c15be0a6311ff674fe49345169",
-    "impvpn-android-armeabi-v7a.apk": "2a4f20e5ce1921c4ad4775dcf04458a17380d46703fb48a3c1e27e5f618ca6ed",
-    "impvpn-android-x86_64.apk": "606d053ca2780eadeeb0346ea2b8cb979236dcdfc7ad7145ebfa842b0f2fee4d"
+    "impvpn-android-arm64-v8a.apk": "a0b8415159f1f1ebd15bb51f68d227677d141283e5f7efd495983d82525d37a7",
+    "impvpn-android-armeabi-v7a.apk": "8e95264718ea2827c234961a93e05532db2b32a5cfd21e44286a978a36e46ad6",
+    "impvpn-android-x86_64.apk": "ed86f3e243e4e2ae77ea59a629c38d50ed5d7d72d2f4ff660b9b24b21ea94ebd"
   },
   "sha256s": {
-    "arm64-v8a": "5e17245e5cb4a34289f9543a0154172dd5a1c4c15be0a6311ff674fe49345169",
-    "armeabi-v7a": "2a4f20e5ce1921c4ad4775dcf04458a17380d46703fb48a3c1e27e5f618ca6ed",
-    "x86_64": "606d053ca2780eadeeb0346ea2b8cb979236dcdfc7ad7145ebfa842b0f2fee4d"
+    "arm64-v8a": "a0b8415159f1f1ebd15bb51f68d227677d141283e5f7efd495983d82525d37a7",
+    "armeabi-v7a": "8e95264718ea2827c234961a93e05532db2b32a5cfd21e44286a978a36e46ad6",
+    "x86_64": "ed86f3e243e4e2ae77ea59a629c38d50ed5d7d72d2f4ff660b9b24b21ea94ebd"
   },
   "file_sizes": {
     "arm64-v8a": 99188097,
-    "armeabi-v7a": 92458379,
-    "x86_64": 105184626
+    "armeabi-v7a": 92523915,
+    "x86_64": 105250162
   },
-  "release_notes": "Начать стало проще: помощник проведёт через вход или регистрацию по шагам.\nСразу после регистрации включается пробный период на 3 дня.\nНе знаете, какую подписку взять, – ответьте на пару вопросов, и приложение подскажет.\nБлизких теперь удобнее подключать: видно, сколько мест занято, и код можно отправить сразу."
+  "release_notes": "Новогоднее оформление: гирлянда, ёлочные игрушки и сугробы на карточках.\nПри включении VPN – салют, и ещё один в новогоднюю ночь.\nОформление само пропадёт после 14 января, а выключить его можно в настройках приложения."
 }
