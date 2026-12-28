@@ -1,29 +1,29 @@
 {
-  "latest_version": "1.5.23",
-  "build_number": 5023,
-  "tag": "v1.5.23-b5023",
-  "download_url": "https://github.com/impVPN/android-builds/releases/download/v1.5.23-b5023/impvpn-android-arm64-v8a.apk",
+  "latest_version": "1.5.24",
+  "build_number": 5024,
+  "tag": "v1.5.24-b5024",
+  "download_url": "https://github.com/impVPN/android-builds/releases/download/v1.5.24-b5024/impvpn-android-arm64-v8a.apk",
   "download_urls": {
-    "arm64-v8a": "https://github.com/impVPN/android-builds/releases/download/v1.5.23-b5023/impvpn-android-arm64-v8a.apk",
-    "armeabi-v7a": "https://github.com/impVPN/android-builds/releases/download/v1.5.23-b5023/impvpn-android-armeabi-v7a.apk",
-    "x86_64": "https://github.com/impVPN/android-builds/releases/download/v1.5.23-b5023/impvpn-android-x86_64.apk"
+    "arm64-v8a": "https://github.com/impVPN/android-builds/releases/download/v1.5.24-b5024/impvpn-android-arm64-v8a.apk",
+    "armeabi-v7a": "https://github.com/impVPN/android-builds/releases/download/v1.5.24-b5024/impvpn-android-armeabi-v7a.apk",
+    "x86_64": "https://github.com/impVPN/android-builds/releases/download/v1.5.24-b5024/impvpn-android-x86_64.apk"
   },
   "is_critical": false,
-  "published_at": "2026-12-27T10:50:05.708549+00:00",
+  "published_at": "2026-12-28T20:23:56.426832+00:00",
   "sha256": {
-    "impvpn-android-arm64-v8a.apk": "0d0a23fd2c1ed8593e3a6fa818a5708131bbd7c92186db65ac1cd68494021ce1",
-    "impvpn-android-armeabi-v7a.apk": "3d21a85fd024b97b269b159d4d395e1e8c278702092591fd0e2f685ceda3725f",
-    "impvpn-android-x86_64.apk": "86ba7d9e74834d8dafa9f1648b10bc520fb4ae0749da5d96f2116a6cf8cd02d8"
+    "impvpn-android-arm64-v8a.apk": "5e17245e5cb4a34289f9543a0154172dd5a1c4c15be0a6311ff674fe49345169",
+    "impvpn-android-armeabi-v7a.apk": "2a4f20e5ce1921c4ad4775dcf04458a17380d46703fb48a3c1e27e5f618ca6ed",
+    "impvpn-android-x86_64.apk": "606d053ca2780eadeeb0346ea2b8cb979236dcdfc7ad7145ebfa842b0f2fee4d"
   },
   "sha256s": {
-    "arm64-v8a": "0d0a23fd2c1ed8593e3a6fa818a5708131bbd7c92186db65ac1cd68494021ce1",
-    "armeabi-v7a": "3d21a85fd024b97b269b159d4d395e1e8c278702092591fd0e2f685ceda3725f",
-    "x86_64": "86ba7d9e74834d8dafa9f1648b10bc520fb4ae0749da5d96f2116a6cf8cd02d8"
+    "arm64-v8a": "5e17245e5cb4a34289f9543a0154172dd5a1c4c15be0a6311ff674fe49345169",
+    "armeabi-v7a": "2a4f20e5ce1921c4ad4775dcf04458a17380d46703fb48a3c1e27e5f618ca6ed",
+    "x86_64": "606d053ca2780eadeeb0346ea2b8cb979236dcdfc7ad7145ebfa842b0f2fee4d"
   },
   "file_sizes": {
-    "arm64-v8a": 98925953,
-    "armeabi-v7a": 92196235,
-    "x86_64": 104988018
+    "arm64-v8a": 99188097,
+    "armeabi-v7a": 92458379,
+    "x86_64": 105184626
   },
-  "release_notes": "Если телефон не разрешает приложению обновить само себя, обновление теперь можно скачать через браузер."
+  "release_notes": "Начать стало проще: помощник проведёт через вход или регистрацию по шагам.\nСразу после регистрации включается пробный период на 3 дня.\nНе знаете, какую подписку взять, – ответьте на пару вопросов, и приложение подскажет.\nБлизких теперь удобнее подключать: видно, сколько мест занято, и код можно отправить сразу."
 }
