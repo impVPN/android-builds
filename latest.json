@@ -1,29 +1,29 @@
 {
-  "latest_version": "1.5.25",
-  "build_number": 5025,
-  "tag": "v1.5.25-b5025",
-  "download_url": "https://github.com/impVPN/android-builds/releases/download/v1.5.25-b5025/impvpn-android-arm64-v8a.apk",
+  "latest_version": "1.5.26",
+  "build_number": 5026,
+  "tag": "v1.5.26-b5026",
+  "download_url": "https://github.com/impVPN/android-builds/releases/download/v1.5.26-b5026/impvpn-android-arm64-v8a.apk",
   "download_urls": {
-    "arm64-v8a": "https://github.com/impVPN/android-builds/releases/download/v1.5.25-b5025/impvpn-android-arm64-v8a.apk",
-    "armeabi-v7a": "https://github.com/impVPN/android-builds/releases/download/v1.5.25-b5025/impvpn-android-armeabi-v7a.apk",
-    "x86_64": "https://github.com/impVPN/android-builds/releases/download/v1.5.25-b5025/impvpn-android-x86_64.apk"
+    "arm64-v8a": "https://github.com/impVPN/android-builds/releases/download/v1.5.26-b5026/impvpn-android-arm64-v8a.apk",
+    "armeabi-v7a": "https://github.com/impVPN/android-builds/releases/download/v1.5.26-b5026/impvpn-android-armeabi-v7a.apk",
+    "x86_64": "https://github.com/impVPN/android-builds/releases/download/v1.5.26-b5026/impvpn-android-x86_64.apk"
   },
   "is_critical": false,
-  "published_at": "2026-12-28T23:19:02.829483+00:00",
+  "published_at": "2026-12-31T13:27:04.298140+00:00",
   "sha256": {
-    "impvpn-android-arm64-v8a.apk": "a0b8415159f1f1ebd15bb51f68d227677d141283e5f7efd495983d82525d37a7",
-    "impvpn-android-armeabi-v7a.apk": "8e95264718ea2827c234961a93e05532db2b32a5cfd21e44286a978a36e46ad6",
-    "impvpn-android-x86_64.apk": "ed86f3e243e4e2ae77ea59a629c38d50ed5d7d72d2f4ff660b9b24b21ea94ebd"
+    "impvpn-android-arm64-v8a.apk": "4605231a73648529626b63d855c032fa799ece6674a2cb5f7fcc6488b33cec27",
+    "impvpn-android-armeabi-v7a.apk": "d06306343f8da61a3f10f268fe9669667c8b99229f1d38e64a61845cbd8166e0",
+    "impvpn-android-x86_64.apk": "1d1bcbdc4ce07aae55e7f2001ecd5ac77112028c258c28078a0ed74ab669f2b6"
   },
   "sha256s": {
-    "arm64-v8a": "a0b8415159f1f1ebd15bb51f68d227677d141283e5f7efd495983d82525d37a7",
-    "armeabi-v7a": "8e95264718ea2827c234961a93e05532db2b32a5cfd21e44286a978a36e46ad6",
-    "x86_64": "ed86f3e243e4e2ae77ea59a629c38d50ed5d7d72d2f4ff660b9b24b21ea94ebd"
+    "arm64-v8a": "4605231a73648529626b63d855c032fa799ece6674a2cb5f7fcc6488b33cec27",
+    "armeabi-v7a": "d06306343f8da61a3f10f268fe9669667c8b99229f1d38e64a61845cbd8166e0",
+    "x86_64": "1d1bcbdc4ce07aae55e7f2001ecd5ac77112028c258c28078a0ed74ab669f2b6"
   },
   "file_sizes": {
     "arm64-v8a": 99188097,
-    "armeabi-v7a": 92523915,
+    "armeabi-v7a": 92540299,
     "x86_64": 105250162
   },
-  "release_notes": "Новогоднее оформление: гирлянда, ёлочные игрушки и сугробы на карточках.\nПри включении VPN – салют, и ещё один в новогоднюю ночь.\nОформление само пропадёт после 14 января, а выключить его можно в настройках приложения."
+  "release_notes": "Если все места для устройств заняты, приложение сразу покажет, какое из них давно не выходило на связь. Его можно отключить и подключить этот телефон на том же экране.\nНовогодние игрушки больше не закрывают знак «Премиум»."
 }
